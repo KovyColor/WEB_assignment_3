@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Assignment #3 — Cristiano Ronaldo (CR7)</title>
+  <meta name="description" content="Advanced CSS assignment: Flexbox & Grid demo themed about Cristiano Ronaldo">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site">
+
+    <!-- Header with Flexbox nav -->
+    <header class="site-header">
+      <div class="top">
+        <div class="logo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg" alt="CR7">
+          <div>
+            <div class="brand">Cristiano Ronaldo — CR7</div>
+            <div class="muted" style="font-size:.85rem">Advanced CSS Assignment #3 — Flexbox & Grid</div>
+          </div>
+        </div>
+
+        <nav aria-label="Main navigation">
+          <a href="#cards">Cards</a>
+          <a href="#layout">Layout</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#report" class="report-link">Report</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Part 1: Flexbox Cards -->
+    <section id="cards" class="site-section">
+      <h2>Part 1 — Flexbox</h2>
+      <h3>Task 0: Navigation</h3>
+      <h3>Task 1: Card Row — CR7 Facts</h3>
+
+      <div class="cards" aria-label="CR7 cards">
+        <article class="card">
+          <img src="https://i.pinimg.com/originals/a6/b4/f1/a6b4f1d87bb4d87e291bb6f8e17fcc07.jpg" alt="CR7 action">
+          <div>
+            <h3>Goals & Records</h3>
+            <p class="muted">All-time top scorer for club & country, countless hat-tricks and historic records across competitions.</p>
+          </div>
+          <div class="foot">
+            <small class="muted">Updated 2025</small>
+            <div>
+              <button>Read</button>
+              <button class="primary">Open</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://metro.co.uk/wp-content/uploads/2016/07/546083194.jpg?quality=90&amp;strip=all&amp;w=1200&amp;h=630&amp;crop=1" alt="CR7 celebration">
+          <div>
+            <h3>Trophies</h3>
+            <p class="muted">Multiple domestic titles, 5× Ballon d'Or, Champions League wins, and international trophies with Portugal.</p>
+          </div>
+          <div class="foot">
+            <small class="muted">Updated 2025</small>
+            <div>
+              <button>Read</button>
+              <button class="primary">Open</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://i.pinimg.com/originals/ab/50/95/ab5095351d379332f20a9e17796e4ecd.jpg" alt="CR7 portrait">
+          <div>
+            <h3>Off the Pitch</h3>
+            <p class="muted">Business ventures, philanthropy, global brand CR7 — influence beyond football.</p>
+          </div>
+          <div class="foot">
+            <small class="muted">Updated 2025</small>
+            <div>
+              <button>Read</button>
+              <button class="primary">Open</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Part 2: Grid layout + Gallery -->
+    <section id="layout" class="site-section">
+      <h2>Part 2 — Grid System</h2>
+      <div class="layout">
+
+        <div class="header panel">
+          <h3>CR7 — Career Snapshot</h3>
+          <p class="muted">Header spans across the top (grid area). Sidebar on left, main content on right, footer across bottom.</p>
+        </div>
+
+        <aside class="sidebar panel">
+          <div class="sidebar-inner">
+            <div class="profile">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg" alt="CR7 portrait">
+              <strong>Cristiano Ronaldo</strong>
+              <div class="muted">Position: Forward • Nationality: Portugal</div>
+            </div>
+
+            <hr>
+
+            <div>
+              <h4>Quick Stats</h4>
+              <ul>
+                <li>Matches: 1,100+</li>
+                <li>Goals: 900+</li>
+                <li>Assists: 250+</li>
+              </ul>
+            </div>
+          </div>
+        </aside>
+
+        <main class="main panel">
+          <h3>Main Article — Career Highlights</h3>
+          <p class="muted">From Sporting CP to Manchester United, Real Madrid, Juventus, Al-Nassr and Portugal national team — a career built on consistency and evolution. Below is an image gallery illustrating moments from different periods.</p>
+
+          <h4>Task 3 — Image Gallery</h4>
+          <div class="gallery" aria-label="CR7 gallery">
+            <div class="imgwrap"><img src="https://i.ytimg.com/vi/-FFSOoCBd6c/maxresdefault.jpg" alt="cr1"><div class="caption">Sporting CP — early years</div></div>
+            <div class="imgwrap"><img src="https://i.pinimg.com/originals/40/ee/ae/40eeae87dda10c52d1e7e98f39629031.jpg" alt="cr2"><div class="caption">Manchester United</div></div>
+            <div class="imgwrap"><img src="https://www.soccer.ru/sites/default/files/cristiano-ronaldo-real-madrid-champons-league_13wnw3yuz1nd51f9hso5zns1gf.jpg" alt="cr3"><div class="caption">Real Madrid glory</div></div>
+            <div class="imgwrap"><img src="https://cdn.profile.ru/wp-content/uploads/2021/03/Krishtianu-Ronaldu-Ronaldo.jpg" alt="cr4"><div class="caption">Juventus days</div></div>
+            <div class="imgwrap"><img src="https://cdn.profile.ru/wp-content/uploads/2021/03/Krishtianu-Ronaldu-Ronaldo.jpg" alt="cr5"><div class="caption">Portugal — National Team</div></div>
+            <div class="imgwrap"><img src="https://i.pinimg.com/736x/58/36/e0/5836e00c0c400324faf1d0312ee1a716.jpg" alt="cr6"><div class="caption">Champions League moments</div></div>
+            <div class="imgwrap"><img src="https://cdn.sovsport.prod.plat.agency/Krishtianu_Ronaldu_Set_Ronaldu_2webp_21dbef772a.webp?width=1000&height=720" alt="cr7"><div class="caption">Training & discipline</div></div>
+            <div class="imgwrap"><img src="https://yt3.googleusercontent.com/QJewHpLxpuqXcVTpJvbF3TaOTPK0E8qKK2-g8vkgMcGHQtGw8IH6lR2dXiIDGcA1RUUdwR0wK3g=s900-c-k-c0x00ffffff-no-rj" alt="cr8"><div class="caption">CR7 brand</div></div>
+            <div class="imgwrap"><img src="https://aif-s3.aif.ru/images/025/044/104ad6d212382d33330fbbed88fc020d.jpg" alt="cr9"><div class="caption">Trophy cabinet</div></div>
+          </div>
+        </main>
+
+        <footer class="footer panel">
+          <div class="muted">Dreams are not what you see in your sleep, dreams are things which do not let you sleep.</div>
+        </footer>
+      </div>
+    </section>
+
+    <!-- Part 3: Portfolio combining Grid & Flexbox -->
+    <section id="portfolio" class="site-section">
+      <h2>Part 3 — Combining Flexbox & Grid</h2>
+      <p class="muted">Below — projects / mini-portfolio about CR7-themed pages or components.</p>
+
+      <div class="portfolio">
+        <div class="projects">
+          <article class="project">
+            <div class="preview">
+              <img src="https://statico.sportskeeda.com/editor/2025/04/9c347-17442011827359-1920.jpg" alt="pj1">
+              <div>
+                <h4>Goal Stats Component</h4>
+                <p class="muted">Interactive stat cards showing goals by competition.</p>
+              </div>
+            </div>
+            <div class="meta">
+              <div class="muted">HTML • CSS • JS</div>
+              <div>
+                <button>View</button>
+                <button class="primary">Open</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="preview">
+              <img src="https://heightline.com/wp-content/uploads/Ronaldo-Timeline.jpg" alt="pj2">
+              <div>
+                <h4>Timeline</h4>
+                <p class="muted">Responsive career timeline using CSS Grid.</p>
+              </div>
+            </div>
+            <div class="meta">
+              <div class="muted">Grid • Accessibility</div>
+              <div>
+                <button>View</button>
+                <button class="primary">Open</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="preview">
+              <img src="https://i.pinimg.com/736x/ea/0b/d7/ea0bd795a637f0e3370312684f7c165a.jpg" alt="pj3">
+              <div>
+                <h4>Gallery Slider</h4>
+                <p class="muted">A CSS-only gallery with hover captions (from Task 3).</p>
+              </div>
+            </div>
+            <div class="meta">
+              <div class="muted">CSS Animations</div>
+              <div>
+                <button>View</button>
+                <button class="primary">Open</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <aside class="panel">
+          <h4>Report & Notes</h4>
+          <p class="muted">It was useful to practice modern positioning skills without using floats or third-party frameworks. The most interesting part was combining Flexbox and Grid in a single project. The experience gained will be helpful in future website creation and preparation for more complex projects.</p>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <small class="muted">Student: Zhanassyl Sherkeno | Group: SE-2433 — Assignment #3 (CR7)</small>
+    </footer>
+
+  </div>
+</body>
+</html>
